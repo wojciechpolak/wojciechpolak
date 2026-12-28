@@ -52,6 +52,11 @@ name = "YACT"
 url = "https://github.com/wojciechpolak/yact"
 
 [[project]]
+repo = "https://github.com/kilovista/kilovista.git"
+name = "Kilovista"
+url = "https://github.com/kilovista/kilovista"
+
+[[project]]
 repo = "https://github.com/retroflops/retroflops.git"
 name = "RetroFlops"
 url = "https://github.com/retroflops/retroflops"
