@@ -12,7 +12,6 @@
 # Lock files are git-tracked, so they count by default and dominate the totals.
 # package-lock.json alone runs to tens of thousands of "JSON" lines.
 exclude_langs = ["JSON"]
-cloc_args = ["--timeout=0"]
 
 [cli]
 # Drop the generated-at stamp, which is otherwise the only thing a rerun over
