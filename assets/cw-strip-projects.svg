@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="92" viewBox="0 0 840 92" role="img" aria-label="Lines of code by project: DUD, Magic Link SSO, RetroFlops, gLifestream, Kilovista, Cheetah News">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="92" viewBox="0 0 840 92" role="img" aria-label="Lines of code by project: DUD, Magic Link SSO, RetroFlops, Kilovista, gLifestream, Cheetah News">
 <style>
     .neutral { fill: #737a87; }
     .neutral-track { fill: #8b929e; }
     .l0 { fill: #b14e43; }
     .l1 { fill: #3fa655; }
     .l2 { fill: #4368b1; }
-    .l3 { fill: #70a23d; }
-    .l4 { fill: #b14382; }
+    .l3 { fill: #b14382; }
+    .l4 { fill: #70a23d; }
     .l5 { fill: #889b3b; }
     .l6 { fill: #b1439f; }
     .l7 { fill: #7c46b8; }
@@ -23,25 +23,25 @@
 </style>
 <circle class="l0" cx="6" cy="13" r="4" fill="#b14e43"/>
 <text x="16" y="17" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="500" text-anchor="start">DUD</text>
-<text x="47.2" y="17" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="start">130k  22.6%</text>
+<text x="47.2" y="17" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="start">130k  22.3%</text>
 <circle class="l1" cx="130.8" cy="13" r="4" fill="#3fa655"/>
 <text x="140.8" y="17" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="500" text-anchor="start">Magic Link SSO</text>
-<text x="240.28" y="17" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="start">99.2k  17.2%</text>
+<text x="240.28" y="17" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="start">99.2k  17.0%</text>
 <circle class="l2" cx="327.62" cy="13" r="4" fill="#4368b1"/>
 <text x="337.62" y="17" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="500" text-anchor="start">RetroFlops</text>
-<text x="408.9" y="17" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="start">89.6k  15.6%</text>
-<circle class="l3" cx="496.24" cy="13" r="4" fill="#70a23d"/>
-<text x="506.24" y="17" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="500" text-anchor="start">gLifestream</text>
-<text x="584.6" y="17" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="start">72.9k  12.7%</text>
-<circle class="l4" cx="671.94" cy="13" r="4" fill="#b14382"/>
-<text x="681.94" y="17" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="500" text-anchor="start">Kilovista</text>
-<text x="739.54" y="17" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="start">67.6k  11.7%</text>
+<text x="408.9" y="17" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="start">89.6k  15.4%</text>
+<circle class="l3" cx="496.24" cy="13" r="4" fill="#b14382"/>
+<text x="506.24" y="17" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="500" text-anchor="start">Kilovista</text>
+<text x="563.84" y="17" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="start">73.8k  12.7%</text>
+<circle class="l4" cx="651.18" cy="13" r="4" fill="#70a23d"/>
+<text x="661.18" y="17" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="500" text-anchor="start">gLifestream</text>
+<text x="739.54" y="17" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="start">72.9k  12.5%</text>
 <circle class="l5" cx="6" cy="35" r="4" fill="#889b3b"/>
 <text x="16" y="39" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="500" text-anchor="start">Cheetah News</text>
-<text x="104.68" y="39" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="start">22.9k  4.0%</text>
+<text x="104.68" y="39" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="start">22.9k  3.9%</text>
 <circle class="l6" cx="188.28" cy="35" r="4" fill="#b1439f"/>
 <text x="198.28" y="39" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="500" text-anchor="start">dproxy</text>
-<text x="244.6" y="39" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="start">21.7k  3.8%</text>
+<text x="244.6" y="39" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="start">21.7k  3.7%</text>
 <circle class="l7" cx="325.67" cy="35" r="4" fill="#7c46b8"/>
 <text x="335.67" y="39" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="500" text-anchor="start">Anubis</text>
 <text x="381.03" y="39" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="start">18.6k  3.2%</text>
@@ -50,7 +50,7 @@
 <text x="560.78" y="39" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="start">9.7k  1.7%</text>
 <circle class="l9" cx="635.58" cy="35" r="4" fill="#5ba63f"/>
 <text x="645.58" y="39" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="500" text-anchor="start">clocwork</text>
-<text x="707.38" y="39" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="start">9.6k  1.7%</text>
+<text x="707.38" y="39" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="start">9.6k  1.6%</text>
 <circle class="l10" cx="6" cy="57" r="4" fill="#409faa"/>
 <text x="16" y="61" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" font-weight="500" text-anchor="start">wcomp</text>
 <text x="64.96" y="61" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="start">7.9k  1.4%</text>
